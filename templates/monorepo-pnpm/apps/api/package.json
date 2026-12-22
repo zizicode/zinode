@@ -1,0 +1,7 @@
+{
+  "name": "@{{PROJECT_NAME}}/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "tsx watch src/index.ts", "build": "tsc" }
+}

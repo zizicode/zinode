@@ -1,0 +1,48 @@
+{
+  "id": "hono-api",
+  "label": "API con Hono + TS",
+  "category": "API",
+  "template": "hono-api",
+  "packages": {
+    "prod": [
+      {
+        "name": "hono",
+        "required": true
+      },
+      {
+        "name": "@hono/node-server",
+        "required": true
+      },
+      {
+        "name": "@supabase/supabase-js",
+        "selected": false,
+        "alias": "supabase"
+      },
+      {
+        "name": "zod",
+        "selected": true
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "required": true
+      },
+      {
+        "name": "tsx",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ],
+  "postInstall": [
+    "git init"
+  ]
+}
