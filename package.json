@@ -1,6 +1,6 @@
 {
   "name": "@vimaz/zinode",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CLI de scaffolding multi-stack",
   "type": "module",
   "bin": {
