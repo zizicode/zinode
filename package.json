@@ -1,5 +1,5 @@
 {
-  "name": "zinode",
+  "name": "@vimaz/zinode",
   "version": "0.1.0",
   "description": "CLI de scaffolding multi-stack",
   "type": "module",
@@ -18,5 +18,18 @@
   "dependencies": {
     "@clack/prompts": "^1.9.0",
     "cross-spawn": "^7.1.2"
+  },
+  "author": "vimazdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zizicode/zinode.git"
+  },
+  "keywords": [
+    "cli",
+    "scaffolding"
+  ],
+  "publishConfig": {
+    "access": "public"
   }
 }
