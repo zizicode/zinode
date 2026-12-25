@@ -1,0 +1,28 @@
+{
+  "name": "{{PROJECT_NAME}}",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "tsc && electron-vite build",
+    "rebuild": "electron-builder install-app-deps",
+    "dist": "npm run build && electron-builder"
+  },
+  "main": "./out/main/index.js",
+  "description": "{{PROJECT_NAME}}",
+  "author": "",
+  "build": {
+    "appId": "com.example.app",
+    "productName": "{{PROJECT_NAME}}",
+    "files": [
+      "out/**"
+    ]
+  },
+  "allowScripts": {
+    "better-sqlite3": true,
+    "electron": true,
+    "esbuild": true,
+    "electron-winstaller": true
+  }
+}

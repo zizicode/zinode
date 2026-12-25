@@ -1,0 +1,137 @@
+{
+  "id": "react-ts-axios-sass-zustand",
+  "label": "React + TS + Axios + Sass + Zustand",
+  "category": "Frontend",
+  "template": "react-ts-api",
+  "packages": {
+    "prod": [
+      {
+        "name": "react",
+        "required": true
+      },
+      {
+        "name": "react-dom",
+        "required": true
+      },
+      {
+        "name": "axios",
+        "required": true
+      },
+      {
+        "name": "@tanstack/react-query",
+        "required": true
+      },
+      {
+        "name": "zustand",
+        "required": true
+      },
+      {
+        "name": "zod",
+        "required": true
+      },
+      {
+        "name": "react-router",
+        "required": true
+      },
+      {
+        "name": "lucide-react",
+        "selected": true
+      },
+      {
+        "name": "react-icons",
+        "selected": false
+      },
+      {
+        "name": "react-hook-form",
+        "selected": false
+      },
+      {
+        "name": "@hookform/resolvers",
+        "selected": false
+      },
+      {
+        "name": "clsx",
+        "selected": true
+      },
+      {
+        "name": "date-fns",
+        "selected": false
+      },
+      {
+        "name": "motion",
+        "selected": false
+      },
+      {
+        "name": "sonner",
+        "selected": true
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "required": true
+      },
+      {
+        "name": "vite",
+        "required": true
+      },
+      {
+        "name": "@vitejs/plugin-react",
+        "required": true
+      },
+      {
+        "name": "@types/react",
+        "required": true
+      },
+      {
+        "name": "@types/react-dom",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      },
+      {
+        "name": "sass-embedded@1",
+        "required": true,
+        "alias": "sass-embedded"
+      },
+      {
+        "name": "prettier",
+        "selected": true
+      },
+      {
+        "name": "vitest",
+        "selected": false
+      },
+      {
+        "name": "@testing-library/react",
+        "selected": false
+      },
+      {
+        "name": "@testing-library/dom",
+        "selected": false
+      },
+      {
+        "name": "jsdom",
+        "selected": false
+      },
+      {
+        "name": "vite-plugin-svgr",
+        "selected": false
+      },
+      {
+        "name": "vite-plugin-pwa",
+        "selected": false
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "sibiraj-s.vscode-scss-formatter"
+  ],
+  "postInstall": [
+    "git init"
+  ]
+}

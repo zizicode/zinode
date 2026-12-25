@@ -1,0 +1,128 @@
+{
+  "id": "nextjs-ts-t3",
+  "label": "Next.js + TS + Tailwind",
+  "category": "Full-stack",
+  "template": "nextjs-ts",
+  "packages": {
+    "prod": [
+      {
+        "name": "next",
+        "required": true
+      },
+      {
+        "name": "react",
+        "required": true
+      },
+      {
+        "name": "react-dom",
+        "required": true
+      },
+      {
+        "name": "zod",
+        "required": true
+      },
+      {
+        "name": "lucide-react",
+        "selected": true
+      },
+      {
+        "name": "clsx",
+        "required": true
+      },
+      {
+        "name": "tailwind-merge",
+        "required": true
+      },
+      {
+        "name": "zustand",
+        "selected": false
+      },
+      {
+        "name": "@tanstack/react-query",
+        "selected": false
+      },
+      {
+        "name": "react-hook-form",
+        "selected": false
+      },
+      {
+        "name": "@hookform/resolvers",
+        "selected": false
+      },
+      {
+        "name": "@supabase/supabase-js",
+        "selected": false
+      },
+      {
+        "name": "drizzle-orm",
+        "selected": false
+      },
+      {
+        "name": "pg",
+        "selected": false
+      },
+      {
+        "name": "@prisma/client",
+        "selected": false
+      },
+      {
+        "name": "sonner",
+        "selected": false
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript@5",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      },
+      {
+        "name": "@types/react",
+        "required": true
+      },
+      {
+        "name": "@types/react-dom",
+        "required": true
+      },
+      {
+        "name": "tailwindcss",
+        "required": true
+      },
+      {
+        "name": "@tailwindcss/postcss",
+        "required": true
+      },
+      {
+        "name": "drizzle-kit",
+        "selected": false
+      },
+      {
+        "name": "prisma",
+        "selected": false
+      },
+      {
+        "name": "prettier",
+        "selected": true
+      },
+      {
+        "name": "prettier-plugin-tailwindcss",
+        "selected": false
+      },
+      {
+        "name": "vitest",
+        "selected": false
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss"
+  ],
+  "postInstall": [
+    "git init"
+  ]
+}

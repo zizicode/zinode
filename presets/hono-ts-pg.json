@@ -1,0 +1,108 @@
+{
+  "id": "hono-ts-pg",
+  "label": "Hono + TS + PostgreSQL",
+  "category": "Backend",
+  "template": "hono-ts",
+  "packages": {
+    "prod": [
+      {
+        "name": "hono",
+        "required": true
+      },
+      {
+        "name": "@hono/node-server",
+        "required": true
+      },
+      {
+        "name": "@hono/zod-validator",
+        "required": true
+      },
+      {
+        "name": "zod",
+        "required": true
+      },
+      {
+        "name": "drizzle-orm",
+        "required": true
+      },
+      {
+        "name": "pg",
+        "required": true
+      },
+      {
+        "name": "dotenv",
+        "required": true
+      },
+      {
+        "name": "pino",
+        "selected": true
+      },
+      {
+        "name": "@prisma/client",
+        "selected": false
+      },
+      {
+        "name": "@supabase/supabase-js",
+        "selected": false
+      },
+      {
+        "name": "socket.io",
+        "selected": false
+      },
+      {
+        "name": "bcryptjs",
+        "selected": false
+      },
+      {
+        "name": "jose",
+        "selected": false
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "required": true
+      },
+      {
+        "name": "tsx",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      },
+      {
+        "name": "@types/pg",
+        "required": true
+      },
+      {
+        "name": "drizzle-kit",
+        "required": true
+      },
+      {
+        "name": "prisma",
+        "selected": false
+      },
+      {
+        "name": "prettier",
+        "selected": true
+      },
+      {
+        "name": "vitest",
+        "selected": false
+      },
+      {
+        "name": "@types/bcryptjs",
+        "selected": false
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ckolkman.vscode-postgres"
+  ],
+  "postInstall": [
+    "git init"
+  ]
+}

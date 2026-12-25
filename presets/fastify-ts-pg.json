@@ -1,0 +1,92 @@
+{
+  "id": "fastify-ts-pg",
+  "label": "Fastify + TS + PostgreSQL",
+  "category": "Backend",
+  "template": "fastify-ts",
+  "packages": {
+    "prod": [
+      {
+        "name": "fastify",
+        "required": true
+      },
+      {
+        "name": "@fastify/cors",
+        "required": true
+      },
+      {
+        "name": "@fastify/helmet",
+        "required": true
+      },
+      {
+        "name": "fastify-type-provider-zod",
+        "required": true
+      },
+      {
+        "name": "zod",
+        "required": true
+      },
+      {
+        "name": "drizzle-orm",
+        "required": true
+      },
+      {
+        "name": "pg",
+        "required": true
+      },
+      {
+        "name": "dotenv",
+        "required": true
+      },
+      {
+        "name": "@fastify/rate-limit",
+        "selected": false
+      },
+      {
+        "name": "pino",
+        "selected": true
+      },
+      {
+        "name": "pino-pretty",
+        "selected": false
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "required": true
+      },
+      {
+        "name": "tsx",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      },
+      {
+        "name": "@types/pg",
+        "required": true
+      },
+      {
+        "name": "drizzle-kit",
+        "required": true
+      },
+      {
+        "name": "prettier",
+        "selected": true
+      },
+      {
+        "name": "vitest",
+        "selected": false
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ckolkman.vscode-postgres"
+  ],
+  "postInstall": [
+    "git init"
+  ]
+}

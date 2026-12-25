@@ -1,0 +1,96 @@
+{
+  "id": "mern-api-ts",
+  "label": "Express + TS + MongoDB (MERN)",
+  "category": "Backend",
+  "template": "express-mongo-ts",
+  "packages": {
+    "prod": [
+      {
+        "name": "express",
+        "required": true
+      },
+      {
+        "name": "mongoose",
+        "required": true
+      },
+      {
+        "name": "zod",
+        "required": true
+      },
+      {
+        "name": "cors",
+        "required": true
+      },
+      {
+        "name": "helmet",
+        "required": true
+      },
+      {
+        "name": "dotenv",
+        "required": true
+      },
+      {
+        "name": "pino",
+        "selected": false
+      },
+      {
+        "name": "pino-http",
+        "selected": false
+      },
+      {
+        "name": "jsonwebtoken",
+        "selected": false
+      },
+      {
+        "name": "bcryptjs",
+        "selected": false
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "required": true
+      },
+      {
+        "name": "tsx",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      },
+      {
+        "name": "@types/express",
+        "required": true
+      },
+      {
+        "name": "@types/cors",
+        "required": true
+      },
+      {
+        "name": "@types/jsonwebtoken",
+        "selected": false
+      },
+      {
+        "name": "@types/bcryptjs",
+        "selected": false
+      },
+      {
+        "name": "prettier",
+        "selected": true
+      },
+      {
+        "name": "vitest",
+        "selected": false
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "mongodb.mongodb-vscode"
+  ],
+  "postInstall": [
+    "git init"
+  ]
+}

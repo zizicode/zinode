@@ -1,0 +1,115 @@
+{
+  "id": "electron-vite-react-sqlite",
+  "label": "Electron + React + SQLite",
+  "category": "Desktop",
+  "template": "electron-react-ts",
+  "packages": {
+    "prod": [
+      {
+        "name": "react",
+        "required": true
+      },
+      {
+        "name": "react-dom",
+        "required": true
+      },
+      {
+        "name": "better-sqlite3",
+        "required": true
+      },
+      {
+        "name": "zustand",
+        "selected": true
+      },
+      {
+        "name": "react-router",
+        "selected": true
+      },
+      {
+        "name": "lucide-react",
+        "selected": true
+      },
+      {
+        "name": "zod",
+        "selected": true
+      },
+      {
+        "name": "clsx",
+        "selected": true
+      },
+      {
+        "name": "date-fns",
+        "selected": false
+      },
+      {
+        "name": "sonner",
+        "selected": false
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "required": true
+      },
+      {
+        "name": "electron",
+        "required": true
+      },
+      {
+        "name": "electron-vite",
+        "required": true
+      },
+      {
+        "name": "electron-builder",
+        "required": true
+      },
+      {
+        "name": "vite@7",
+        "required": true
+      },
+      {
+        "name": "@vitejs/plugin-react@5",
+        "required": true
+      },
+      {
+        "name": "@types/node",
+        "required": true
+      },
+      {
+        "name": "@types/react",
+        "required": true
+      },
+      {
+        "name": "@types/react-dom",
+        "required": true
+      },
+      {
+        "name": "@types/better-sqlite3",
+        "required": true
+      },
+      {
+        "name": "sass-embedded@1",
+        "selected": true,
+        "alias": "sass-embedded"
+      },
+      {
+        "name": "prettier",
+        "selected": true
+      },
+      {
+        "name": "vitest",
+        "selected": false
+      }
+    ]
+  },
+  "vscodeExtensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "sibiraj-s.vscode-scss-formatter",
+    "alexcvzz.vscode-sqlite"
+  ],
+  "postInstall": [
+    "npm run rebuild",
+    "git init"
+  ]
+}
